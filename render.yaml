@@ -1,6 +1,6 @@
 services:
-  - type: static_site
+  - type: web
     name: monterosa-website
     buildCommand: npm run build
-    publishPath: dist
+    startCommand: npm start
     autoDeploy: true
