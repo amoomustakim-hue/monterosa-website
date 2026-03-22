@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: monterosa-website
+    env: static
+    buildCommand: npm run build
+    publishPath: dist
+    autoDeploy: true
